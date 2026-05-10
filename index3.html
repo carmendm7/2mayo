@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dos de Mayo | Wen Zhou Shi Fu - Zaragoza</title>
+    
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3448/3448099.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f97316',
+                        gold: '#C5A059',
+                        dark: '#080808',
+                        card: '#161616',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav { background: rgba(8, 8, 8, 0.95); backdrop-filter: blur(12px); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .wok-icon { filter: drop-shadow(0 0 8px rgba(249, 115, 22, 0.4)); }
+    </style>
+</head>
+<body class="bg-dark text-zinc-100 antialiased font-['Outfit']">
+
+    <nav class="fixed top-0 w-full z-[100] glass-nav border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/3448/3448099.png" class="w-10 h-10 wok-icon">
+                <div class="flex flex-col leading-none">
+                    <span class="text-xl font-black italic">2 DE MAYO</span>
+                    <span class="text-[9px] font-bold tracking-[0.4em] uppercase text-primary">Wen Zhou Shi Fu</span>
+                </div>
+            </div>
+            <a href="tel:976245596" class="bg-primary px-6 py-3 rounded-full text-sm font-black hover:scale-105 transition shadow-lg shadow-primary/20">LLAMAR</a>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1552611052-33e04de081de?q=80&w=2070')] bg-cover bg-center opacity-30 scale-105"></div>
+        <div class="relative z-10 text-center px-6">
+            <img src="https://cdn-icons-png.flaticon.com/512/3448/3448099.png" class="w-20 h-20 mx-auto mb-6 wok-icon">
+            <h1 class="text-6xl md:text-9xl font-black tracking-tighter uppercase italic mb-8">Sabor <span class="text-primary">Real.</span></h1>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#menu" class="bg-white text-dark px-10 py-4 rounded-2xl font-bold text-lg">Ver Carta</a>
+                <a href="#contacto" class="border border-white/20 px-10 py-4 rounded-2xl font-bold text-lg backdrop-blur-md">Ubicación</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-dark relative z-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-card p-10 rounded-[2.5rem] border border-white/5 text-center transition hover:-translate-y-2">
+                <i class="fas fa-star text-primary text-2xl mb-4"></i>
+                <h3 class="text-4xl font-black mb-2">4.3★</h3>
+                <p class="text-[11px] uppercase font-bold tracking-widest text-zinc-500">Puntuación Google</p>
+            </div>
+            <div class="bg-card p-10 rounded-[2.5rem] border border-white/5 text-center transition hover:-translate-y-2">
+                <i class="fas fa-calendar-check text-zinc-400 text-2xl mb-4"></i>
+                <h3 class="text-4xl font-black mb-2">2007</h3>
+                <p class="text-[11px] uppercase font-bold tracking-widest text-zinc-500">En Zaragoza</p>
+            </div>
+            <div class="bg-card p-10 rounded-[2.5rem] border border-white/5 text-center transition hover:-translate-y-2">
+                <i class="fas fa-leaf text-gold text-2xl mb-4"></i>
+                <h3 class="text-4xl font-black mb-2 italic">Mercado</h3>
+                <p class="text-[11px] uppercase font-bold tracking-widest text-zinc-500">Producto Fresco</p>
+            </div>
+            <div class="bg-card p-10 rounded-[2.5rem] border border-white/5 text-center transition hover:-translate-y-2">
+                <i class="fas fa-map-pin text-zinc-400 text-2xl mb-4"></i>
+                <h3 class="text-4xl font-black mb-2 italic">Zgz</h3>
+                <p class="text-[11px] uppercase font-bold tracking-widest text-zinc-500">San José</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 bg-zinc-900/30">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-5xl font-black text-center mb-16 uppercase italic">Recomendados</h2>
+            <div class="space-y-12">
+                <div class="reveal flex justify-between items-end border-b border-white/10 pb-6">
+                    <div>
+                        <h4 class="text-2xl font-bold italic uppercase text-primary">Fideos Wen Zhou</h4>
+                        <p class="text-zinc-500 italic">Pasta artesana con ternera y verduras</p>
+                    </div>
+                    <span class="text-2xl font-black">11.50€</span>
+                </div>
+                <div class="reveal flex justify-between items-end border-b border-white/10 pb-6">
+                    <div>
+                        <h4 class="text-2xl font-bold italic uppercase text-primary">Gambas Shi Fu</h4>
+                        <p class="text-zinc-500 italic">Salteado especial al fuego de wok</p>
+                    </div>
+                    <span class="text-2xl font-black">14.80€</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+            <h2 class="text-6xl font-black mb-6 italic uppercase">Reserva</h2>
+            <p class="text-2xl mb-2 text-zinc-400 font-bold">C. del Dos de Mayo, 54</p>
+            <p class="text-5xl font-black text-primary mb-10">976 24 55 96</p>
+            <a href="https://www.google.com/maps/dir//Restaurante+Dos+de+Mayo,+Calle+del+Dos+de+Mayo,+54,+50007+Zaragoza" target="_blank" class="bg-white text-dark px-10 py-5 rounded-2xl font-black text-lg shadow-xl">CÓMO LLEGAR</a>
+        </div>
+        <div class="rounded-[3rem] overflow-hidden h-[500px] border border-white/10 shadow-2xl">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2983.8242404169644!2d-0.8781989!3d41.6375005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd591500350d534b%3A0xe726887550f28e67!2sRestaurante%20Dos%20de%20Mayo!5e0!3m2!1ses!2ses!4v1715300000000!5m2!1ses!2ses" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center opacity-30 text-[10px] tracking-[0.5em] font-bold uppercase">
+        © 2026 Wen Zhou Shi Fu · Zaragoza
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
